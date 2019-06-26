@@ -1,1 +1,1 @@
-Welcome to the kaidyth_nrf52_bootloader wiki!
+See the sidebar for common questions
