@@ -6,15 +6,15 @@ Before you get started, you'll need to download and install a few dependencies.
 
 1. First, you need to download the latest [ARM toolchain](https://developer.arm.com/tools-and-software/open-source-software/gnu-toolchain/gnu-rm/downloads)
 
-  > Kaidyth Bootloader has been tested with `2018-q4-major`. Support for other toolchains is at the developers discretion.
+  > Kaidyth Bootloader has been tested with `2019-q4-major`. Support for other toolchains is at the developers discretion.
 
   After downloading and extracting the toolchain, add the `bin/` directory to your `$PATH` environment variable.
 
-2. Download and install [Nordic SDK 15.3.0](https://www.nordicsemi.com/Software-and-Tools/Software/nRF5-SDK)
+2. Download and install [Nordic SDK 16.0.0](https://www.nordicsemi.com/Software-and-Tools/Software/nRF5-SDK)
 
   Extract the Nordic SDK and set `NORDIC_SDK_PATH` environment variable to the extracted directory.
 
-  > Note that you may need to adjust `components/toolchain/gcc/Makefile.posix` with the path to `gcc-arm-none-eabi-7-2018-q2-update/bin/`.
+  > Note that you may need to adjust `components/toolchain/gcc/Makefile.posix` with the path to the ARM GCC `bin` directory.
 
 3. Install the [nRF Command Line Tools](https://www.nordicsemi.com/Software-and-Tools/Development-Tools/nRF5-Command-Line-Tools) provide `mergehex` and `nrfjprog`, which you may need in the event of a bad flash or bootloader change.
 
@@ -59,5 +59,5 @@ make BOARD=mdk-usb-dongle clean_flash
 
 The bootloader can be put into debug mode by setting the `DEBUG=1` make variable at compile time.
 ```
-make DEBUG=1 BOARD=mdk-usb-dongle clean clean_flash
+make DEBUG=1 BOARD=mdk-usb-dongle clean_flash
 ```
