@@ -16,7 +16,7 @@ Before you get started, you'll need to download and install a few dependencies.
 
   > Note that you may need to adjust `components/toolchain/gcc/Makefile.posix` with the path to the ARM GCC `bin` directory.
 
-3. Install the [nRF Command Line Tools](https://www.nordicsemi.com/Software-and-Tools/Development-Tools/nRF5-Command-Line-Tools) provide `mergehex` and `nrfjprog`, which you may need in the event of a bad flash or bootloader change.
+3. Install the [nRF Command Line Tools](https://www.nordicsemi.com/Products/Development-tools/nrf-command-line-tools/download) provide `mergehex` and `nrfjprog`, which you may need in the event of a bad flash or bootloader change.
 
 4. Install [micro-ecc library](https://github.com/kmackay/micro-ecc) following the instructions at https://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.sdk5.v15.0.0%2Fsdk_app_serial_dfu_bootloader.html.
 
